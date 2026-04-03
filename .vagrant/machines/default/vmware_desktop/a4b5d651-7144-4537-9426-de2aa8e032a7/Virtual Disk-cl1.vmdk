@@ -1,0 +1,21 @@
+# Disk DescriptorFile
+version=1
+encoding="UTF-8"
+CID=7470a2ae
+parentCID=0ad0ca64
+createType="twoGbMaxExtentSparse"
+parentFileNameHint="/Users/ritik/.vagrant.d/boxes/spox-VAGRANTSLASH-ubuntu-arm/1.0.0/vmware_desktop/Virtual Disk.vmdk"
+# Extent description
+RW 8323072 SPARSE "Virtual Disk-cl1-s001.vmdk"
+RW 8323072 SPARSE "Virtual Disk-cl1-s002.vmdk"
+RW 8323072 SPARSE "Virtual Disk-cl1-s003.vmdk"
+RW 8323072 SPARSE "Virtual Disk-cl1-s004.vmdk"
+RW 8323072 SPARSE "Virtual Disk-cl1-s005.vmdk"
+RW 8323072 SPARSE "Virtual Disk-cl1-s006.vmdk"
+RW 2490368 SPARSE "Virtual Disk-cl1-s007.vmdk"
+
+# The Disk Data Base 
+#DDB
+
+ddb.fcd.uuid = "00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00"
+ddb.longContentID = "6299fefe75072b1cb66ebe607470a2ae"
